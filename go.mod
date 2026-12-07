@@ -7,7 +7,7 @@ require (
 	gitee.com/linakesi/lzc-sdk v0.1.1-0.20260506063113-fde83c5c266f
 	github.com/AnthonyHewins/gotfy v0.0.11
 	github.com/coreos/go-oidc/v3 v3.21.0
-	github.com/easychen/serverchan-sdk-golang v1.0.0
+	github.com/easychen/serverchan-sdk-golang v1.2.0
 	github.com/gin-gonic/gin v1.12.0
 	github.com/google/uuid v1.6.0
 	github.com/lib-x/entsqlite v0.2.7
